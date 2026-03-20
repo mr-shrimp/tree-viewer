@@ -11,9 +11,6 @@ dist/
 build/
 *.spec
 
-# Installer output
-output/
-
 # OS
 .DS_Store
 Thumbs.db
